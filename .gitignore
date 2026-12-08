@@ -1,0 +1,22 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ML Weights, Checkpoints & Data (keep off GitHub)
+adapters/
+checkpoints/
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.sqlite
+*.db
+data/raw/
+wandb/
+
+# macOS
+.DS_Store
